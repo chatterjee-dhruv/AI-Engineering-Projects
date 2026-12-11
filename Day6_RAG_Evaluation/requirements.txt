@@ -1,0 +1,10 @@
+openai
+pydantic
+mysql-connector-python
+pypdf
+dotenv
+chromadb
+scikit-learn
+langchain-text-splitters  
+python-dotenv
+sentence-transformers
